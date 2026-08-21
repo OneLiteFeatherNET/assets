@@ -8,5 +8,6 @@
       "package-name": "assets",
       "changelog-path": "CHANGELOG.md"
     }
-  }
+  },
+  "bootstrap-sha": "8d9eb693e7b9232d04dc51c586c6dbadb2576712"
 }
